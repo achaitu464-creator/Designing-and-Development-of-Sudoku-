@@ -1,2 +1,13 @@
-# Designing-and-Development-of-Sudoku-
-“A web-based Sudoku game designed and developed using HTML, CSS, and JavaScript to provide an interactive puzzle-solving experience.”
+# Designing and Development of Sudoku
+
+This project is a web-based Sudoku game developed using HTML, CSS, and JavaScript.
+
+## Features
+- Interactive Sudoku grid
+- User-friendly interface
+- Puzzle solving functionality
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
